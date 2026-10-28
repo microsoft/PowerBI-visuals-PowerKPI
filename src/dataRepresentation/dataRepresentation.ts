@@ -34,6 +34,7 @@ import {
 
 import { Settings } from "../settings/settings";
 import { IDataRepresentationX } from "./dataRepresentationAxis";
+import { IDataRepresentationZoom } from "./dataRepresentationZoom";
 
 export interface IDataRepresentation {
     series: IDataRepresentationSeries[];
@@ -47,4 +48,7 @@ export interface IDataRepresentation {
     x: IDataRepresentationX;
     locale: string;
     isGrouped?: boolean;
+    // The range each zoom slider keeps. Held by the visual across renders rather
+    // than persisted, so it behaves like the zoom of the built in visuals
+    zoom: IDataRepresentationZoom;
 }
