@@ -43,6 +43,13 @@ export class SubtitleDescriptor extends FontSizeDescriptor {
         placeholder: ""
     });
 
+    public wordWrap = new formattingSettings.ToggleSwitch({
+        name: "wordWrap",
+        displayName: "Word wrap",
+        description: "Wrap long subtitle text onto multiple lines",
+        value: false
+    });
+
     public fontColor = new formattingSettings.ColorPicker({
         name: "fontColor",
         displayNameKey: "Visual_Font_Color",
@@ -66,7 +73,7 @@ export class SubtitleDescriptor extends FontSizeDescriptor {
         super(viewport)
 
         this.useExtendedFontPicker()
-        this.slices = [this.titleText, this.font, this.fontColor, this.background, this.alignment];
+        this.slices = [this.titleText, this.wordWrap, this.font, this.fontColor, this.background, this.alignment];
         this.name = "subtitle";
         this.displayNameKey = "Visual_Subtitle";
     }

@@ -59,10 +59,18 @@
         "layout": {
           "type": {
             "enumeration": [
-              { "value": "Top" },
-              { "value": "Left" },
-              { "value": "Bottom" },
-              { "value": "Right"  }
+              {
+                "value": "Top"
+              },
+              {
+                "value": "Left"
+              },
+              {
+                "value": "Bottom"
+              },
+              {
+                "value": "Right"
+              }
             ]
           }
         }
@@ -80,6 +88,11 @@
             "text": true
           },
           "suppressFormatPainterCopy": true
+        },
+        "wordWrap": {
+          "type": {
+            "bool": true
+          }
         },
         "isBold": {
           "type": {
@@ -148,26 +161,66 @@
         "shape_0": {
           "type": {
             "enumeration": [
-              { "value": "circle-full" },
-              { "value": "triangle" },
-              { "value": "rhombus" },
-              { "value": "square" },
-              { "value": "flag" },
-              { "value": "exclamation" },
-              { "value": "checkmark" },
-              { "value": "arrow-up" },
-              { "value": "arrow-right-up" },
-              { "value": "arrow-right-down" },
-              { "value": "arrow-down" },
-              { "value": "caret-up" },
-              { "value": "caret-down" },
-              { "value": "circle-empty" },
-              { "value": "circle-x" },
-              { "value": "circle-exclamation" },
-              { "value": "circle-checkmark" },
-              { "value": "x" },
-              { "value": "star-empty" },
-              { "value": "star-full"  }
+              {
+                "value": "circle-full"
+              },
+              {
+                "value": "triangle"
+              },
+              {
+                "value": "rhombus"
+              },
+              {
+                "value": "square"
+              },
+              {
+                "value": "flag"
+              },
+              {
+                "value": "exclamation"
+              },
+              {
+                "value": "checkmark"
+              },
+              {
+                "value": "arrow-up"
+              },
+              {
+                "value": "arrow-right-up"
+              },
+              {
+                "value": "arrow-right-down"
+              },
+              {
+                "value": "arrow-down"
+              },
+              {
+                "value": "caret-up"
+              },
+              {
+                "value": "caret-down"
+              },
+              {
+                "value": "circle-empty"
+              },
+              {
+                "value": "circle-x"
+              },
+              {
+                "value": "circle-exclamation"
+              },
+              {
+                "value": "circle-checkmark"
+              },
+              {
+                "value": "x"
+              },
+              {
+                "value": "star-empty"
+              },
+              {
+                "value": "star-full"
+              }
             ]
           }
         },
@@ -188,26 +241,66 @@
         "shape_1": {
           "type": {
             "enumeration": [
-              { "value": "circle-full" },
-              { "value": "triangle" },
-              { "value": "rhombus" },
-              { "value": "square" },
-              { "value": "flag" },
-              { "value": "exclamation" },
-              { "value": "checkmark" },
-              { "value": "arrow-up" },
-              { "value": "arrow-right-up" },
-              { "value": "arrow-right-down" },
-              { "value": "arrow-down" },
-              { "value": "caret-up" },
-              { "value": "caret-down" },
-              { "value": "circle-empty" },
-              { "value": "circle-x" },
-              { "value": "circle-exclamation" },
-              { "value": "circle-checkmark" },
-              { "value": "x" },
-              { "value": "star-empty" },
-              { "value": "star-full"  }
+              {
+                "value": "circle-full"
+              },
+              {
+                "value": "triangle"
+              },
+              {
+                "value": "rhombus"
+              },
+              {
+                "value": "square"
+              },
+              {
+                "value": "flag"
+              },
+              {
+                "value": "exclamation"
+              },
+              {
+                "value": "checkmark"
+              },
+              {
+                "value": "arrow-up"
+              },
+              {
+                "value": "arrow-right-up"
+              },
+              {
+                "value": "arrow-right-down"
+              },
+              {
+                "value": "arrow-down"
+              },
+              {
+                "value": "caret-up"
+              },
+              {
+                "value": "caret-down"
+              },
+              {
+                "value": "circle-empty"
+              },
+              {
+                "value": "circle-x"
+              },
+              {
+                "value": "circle-exclamation"
+              },
+              {
+                "value": "circle-checkmark"
+              },
+              {
+                "value": "x"
+              },
+              {
+                "value": "star-empty"
+              },
+              {
+                "value": "star-full"
+              }
             ]
           }
         },
@@ -228,26 +321,66 @@
         "shape_2": {
           "type": {
             "enumeration": [
-              { "value": "circle-full" },
-              { "value": "triangle" },
-              { "value": "rhombus" },
-              { "value": "square" },
-              { "value": "flag" },
-              { "value": "exclamation" },
-              { "value": "checkmark" },
-              { "value": "arrow-up" },
-              { "value": "arrow-right-up" },
-              { "value": "arrow-right-down" },
-              { "value": "arrow-down" },
-              { "value": "caret-up" },
-              { "value": "caret-down" },
-              { "value": "circle-empty" },
-              { "value": "circle-x" },
-              { "value": "circle-exclamation" },
-              { "value": "circle-checkmark" },
-              { "value": "x" },
-              { "value": "star-empty" },
-              { "value": "star-full"  }
+              {
+                "value": "circle-full"
+              },
+              {
+                "value": "triangle"
+              },
+              {
+                "value": "rhombus"
+              },
+              {
+                "value": "square"
+              },
+              {
+                "value": "flag"
+              },
+              {
+                "value": "exclamation"
+              },
+              {
+                "value": "checkmark"
+              },
+              {
+                "value": "arrow-up"
+              },
+              {
+                "value": "arrow-right-up"
+              },
+              {
+                "value": "arrow-right-down"
+              },
+              {
+                "value": "arrow-down"
+              },
+              {
+                "value": "caret-up"
+              },
+              {
+                "value": "caret-down"
+              },
+              {
+                "value": "circle-empty"
+              },
+              {
+                "value": "circle-x"
+              },
+              {
+                "value": "circle-exclamation"
+              },
+              {
+                "value": "circle-checkmark"
+              },
+              {
+                "value": "x"
+              },
+              {
+                "value": "star-empty"
+              },
+              {
+                "value": "star-full"
+              }
             ]
           }
         },
@@ -268,26 +401,66 @@
         "shape_3": {
           "type": {
             "enumeration": [
-              { "value": "circle-full" },
-              { "value": "triangle" },
-              { "value": "rhombus" },
-              { "value": "square" },
-              { "value": "flag" },
-              { "value": "exclamation" },
-              { "value": "checkmark" },
-              { "value": "arrow-up" },
-              { "value": "arrow-right-up" },
-              { "value": "arrow-right-down" },
-              { "value": "arrow-down" },
-              { "value": "caret-up" },
-              { "value": "caret-down" },
-              { "value": "circle-empty" },
-              { "value": "circle-x" },
-              { "value": "circle-exclamation" },
-              { "value": "circle-checkmark" },
-              { "value": "x" },
-              { "value": "star-empty" },
-              { "value": "star-full"  }
+              {
+                "value": "circle-full"
+              },
+              {
+                "value": "triangle"
+              },
+              {
+                "value": "rhombus"
+              },
+              {
+                "value": "square"
+              },
+              {
+                "value": "flag"
+              },
+              {
+                "value": "exclamation"
+              },
+              {
+                "value": "checkmark"
+              },
+              {
+                "value": "arrow-up"
+              },
+              {
+                "value": "arrow-right-up"
+              },
+              {
+                "value": "arrow-right-down"
+              },
+              {
+                "value": "arrow-down"
+              },
+              {
+                "value": "caret-up"
+              },
+              {
+                "value": "caret-down"
+              },
+              {
+                "value": "circle-empty"
+              },
+              {
+                "value": "circle-x"
+              },
+              {
+                "value": "circle-exclamation"
+              },
+              {
+                "value": "circle-checkmark"
+              },
+              {
+                "value": "x"
+              },
+              {
+                "value": "star-empty"
+              },
+              {
+                "value": "star-full"
+              }
             ]
           }
         },
@@ -308,26 +481,66 @@
         "shape_4": {
           "type": {
             "enumeration": [
-              { "value": "circle-full" },
-              { "value": "triangle" },
-              { "value": "rhombus" },
-              { "value": "square" },
-              { "value": "flag" },
-              { "value": "exclamation" },
-              { "value": "checkmark" },
-              { "value": "arrow-up" },
-              { "value": "arrow-right-up" },
-              { "value": "arrow-right-down" },
-              { "value": "arrow-down" },
-              { "value": "caret-up" },
-              { "value": "caret-down" },
-              { "value": "circle-empty" },
-              { "value": "circle-x" },
-              { "value": "circle-exclamation" },
-              { "value": "circle-checkmark" },
-              { "value": "x" },
-              { "value": "star-empty" },
-              { "value": "star-full"  }
+              {
+                "value": "circle-full"
+              },
+              {
+                "value": "triangle"
+              },
+              {
+                "value": "rhombus"
+              },
+              {
+                "value": "square"
+              },
+              {
+                "value": "flag"
+              },
+              {
+                "value": "exclamation"
+              },
+              {
+                "value": "checkmark"
+              },
+              {
+                "value": "arrow-up"
+              },
+              {
+                "value": "arrow-right-up"
+              },
+              {
+                "value": "arrow-right-down"
+              },
+              {
+                "value": "arrow-down"
+              },
+              {
+                "value": "caret-up"
+              },
+              {
+                "value": "caret-down"
+              },
+              {
+                "value": "circle-empty"
+              },
+              {
+                "value": "circle-x"
+              },
+              {
+                "value": "circle-exclamation"
+              },
+              {
+                "value": "circle-checkmark"
+              },
+              {
+                "value": "x"
+              },
+              {
+                "value": "star-empty"
+              },
+              {
+                "value": "star-full"
+              }
             ]
           }
         },
@@ -351,8 +564,12 @@
         "position": {
           "type": {
             "enumeration": [
-              { "value": "Left" },
-              { "value": "Right"  }
+              {
+                "value": "Left"
+              },
+              {
+                "value": "Right"
+              }
             ]
           }
         },
@@ -857,8 +1074,13 @@
         "mode": {
           "type": {
             "enumeration": [
-              { "value": "joint" },
-              { "value": "granular" }]
+              {
+                "value": "joint"
+              },
+              {
+                "value": "granular"
+              }
+            ]
           }
         },
         "fillColor": {
@@ -883,8 +1105,13 @@
         "lineType": {
           "type": {
             "enumeration": [
-              { "value": "line" },
-              { "value": "area"}]
+              {
+                "value": "line"
+              },
+              {
+                "value": "area"
+              }
+            ]
           }
         },
         "thickness": {
@@ -905,33 +1132,70 @@
         "lineStyle": {
           "type": {
             "enumeration": [
-              { "value": "solidLine" },
-              { "value": "dottedLine" },
-              { "value": "dashedLine" },
-              { "value": "dotDashedLine"}]
+              {
+                "value": "solidLine"
+              },
+              {
+                "value": "dottedLine"
+              },
+              {
+                "value": "dashedLine"
+              },
+              {
+                "value": "dotDashedLine"
+              }
+            ]
           }
         },
         "interpolation": {
           "type": {
             "enumeration": [
-              { "value": "linear" },
-              { "value": "step-before" },
-              { "value": "step-after" },
-              { "value": "basis" },
-              { "value": "basis-open" },
-              { "value": "basis-closed" },
-              { "value": "cardinal" },
-              { "value": "cardinal-open" },
-              { "value": "cardinal-closed" },
-              { "value": "monotone"}]
+              {
+                "value": "linear"
+              },
+              {
+                "value": "step-before"
+              },
+              {
+                "value": "step-after"
+              },
+              {
+                "value": "basis"
+              },
+              {
+                "value": "basis-open"
+              },
+              {
+                "value": "basis-closed"
+              },
+              {
+                "value": "cardinal"
+              },
+              {
+                "value": "cardinal-open"
+              },
+              {
+                "value": "cardinal-closed"
+              },
+              {
+                "value": "monotone"
+              }
+            ]
           }
         },
         "interpolationWithColorizedLine": {
           "type": {
             "enumeration": [
-              { "value": "linear" },
-              { "value": "step-before" },
-              { "value": "step-after"}]
+              {
+                "value": "linear"
+              },
+              {
+                "value": "step-before"
+              },
+              {
+                "value": "step-after"
+              }
+            ]
           }
         }
       }
@@ -954,10 +1218,19 @@
         "lineStyle": {
           "type": {
             "enumeration": [
-              { "value": "solidLine" },
-              { "value": "dottedLine" },
-              { "value": "dashedLine" },
-              { "value": "dotDashedLine"}]
+              {
+                "value": "solidLine"
+              },
+              {
+                "value": "dottedLine"
+              },
+              {
+                "value": "dashedLine"
+              },
+              {
+                "value": "dotDashedLine"
+              }
+            ]
           }
         }
       }
@@ -981,14 +1254,30 @@
         "position": {
           "type": {
             "enumeration": [
-              { "value": "Top" },
-              { "value": "Bottom" },
-              { "value": "Left" },
-              { "value": "Right" },
-              { "value": "TopCenter" },
-              { "value": "BottomCenter" },
-              { "value": "LeftCenter" },
-              { "value": "RightCenter"  }
+              {
+                "value": "Top"
+              },
+              {
+                "value": "Bottom"
+              },
+              {
+                "value": "Left"
+              },
+              {
+                "value": "Right"
+              },
+              {
+                "value": "TopCenter"
+              },
+              {
+                "value": "BottomCenter"
+              },
+              {
+                "value": "LeftCenter"
+              },
+              {
+                "value": "RightCenter"
+              }
             ]
           }
         },
@@ -1028,10 +1317,18 @@
         "style": {
           "type": {
             "enumeration": [
-              { "value": "circle" },
-              { "value": "box" },
-              { "value": "line" },
-              { "value": "styledLine"  }
+              {
+                "value": "circle"
+              },
+              {
+                "value": "box"
+              },
+              {
+                "value": "line"
+              },
+              {
+                "value": "styledLine"
+              }
             ]
           }
         }
@@ -1091,8 +1388,12 @@
         "type": {
           "type": {
             "enumeration": [
-              { "value": "0" },
-              { "value": "1"  }
+              {
+                "value": "0"
+              },
+              {
+                "value": "1"
+              }
             ]
           }
         }

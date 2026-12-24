@@ -56,7 +56,7 @@ export class SubtitleComponent extends BaseComponent<IVisualComponentConstructor
     }
 
     public render(options: IVisualComponentRenderOptions): void {
-        const { data: { settings: { subtitle } }, colorPalette } = options;
+        const { data: { settings: { subtitle }, viewport }, colorPalette } = options;
 
         const data: SubtitleDescriptor[] = subtitle.isElementShown()
             ? [subtitle]
@@ -67,6 +67,13 @@ export class SubtitleComponent extends BaseComponent<IVisualComponentConstructor
             .data(data);
 
         const isHighContrast: boolean = colorPalette.isHighContrast;
+        const isWordWrap: boolean = subtitle.wordWrap.value;
+
+        // Dashboard tile safety ceiling: cap subtitle at 25% of the viewport height
+        // so it never monopolises a small tile. Only applied when word-wrap is on.
+        const maxHeightPx: string | null = isWordWrap
+            ? pixelConverter.toString(Math.floor(viewport.height * 0.25))
+            : null;
 
         subtitleSelection
             .enter()
@@ -74,6 +81,11 @@ export class SubtitleComponent extends BaseComponent<IVisualComponentConstructor
             .classed(this.subTitleSelector.className, true)
             .merge(subtitleSelection)
             .text((settings: SubtitleDescriptor) => settings.titleText.value)
+            // Drive white-space via both class (LESS rule) and inline style so
+            // report-export render engines that strip class-based rules still work.
+            .classed("wordWrap", isWordWrap)
+            .style("white-space", isWordWrap ? "pre-wrap" : "pre")
+            .style("max-height", maxHeightPx)
             .style("color", (settings: SubtitleDescriptor) => isHighContrast ? colorPalette.foreground.value : settings.fontColor.value.value)
             .style("text-align", (settings: SubtitleDescriptor) => settings.alignment.value)
             .style("font-size", (settings: SubtitleDescriptor) => {
@@ -81,7 +93,7 @@ export class SubtitleComponent extends BaseComponent<IVisualComponentConstructor
 
                 return pixelConverter.toString(fontSizeInPx);
             })
-            .style("background-color", (settings: SubtitleDescriptor) => isHighContrast ? colorPalette.background.value :settings.background.value.value)
+            .style("background-color", (settings: SubtitleDescriptor) => isHighContrast ? colorPalette.background.value : settings.background.value.value)
             .style("font-family", (settings: SubtitleDescriptor) => settings.font.fontFamily.value)
             .classed(this.boldClassName, subtitle.font.bold.value)
             .classed(this.italicClassName, subtitle.font.italic.value);
